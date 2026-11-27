@@ -1,0 +1,3 @@
+
+# GPU 直通 romfile
+/var/lib/libvirt/images/rx580.rom r,

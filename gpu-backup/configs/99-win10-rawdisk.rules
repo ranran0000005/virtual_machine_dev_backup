@@ -1,0 +1,2 @@
+# sdd = Windows 系统盘，整盘直通给虚拟机；禁止 udisks/桌面自动挂载，防止宿主机写入损坏 NTFS
+ACTION=="add|change", SUBSYSTEM=="block", ENV{ID_SERIAL_SHORT}=="2501VE1R910D0750", ENV{UDISKS_IGNORE}="1", ENV{UDISKS_AUTO}="0"
