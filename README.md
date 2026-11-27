@@ -1,4 +1,4 @@
-# GPU 直通排查备份说明
+# GPU 直通排查备份说明(失败）
 
 本目录为 ASUS Z97-AR + i7-4790K（Ubuntu 宿主机）RX580 整卡直通排查的配置备份，
 来源于宿主机 `/home/ranran/gpu-passthrough-backup-20261126.tar.gz`，拉取后解压为 `gpu-backup/`。
